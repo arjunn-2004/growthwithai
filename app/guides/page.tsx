@@ -18,7 +18,7 @@ export default function GuidesPage() {
         subtitle="Clear explanations, practical workflows and useful examples."
         description="Start with the AEO topic cluster or explore SEO foundations. Each guide includes a table of contents, related reading and references."
         actions={
-          <Link href="/resources" className="inline-flex rounded-full bg-lime-300 px-5 py-3 text-sm font-medium text-[#111111] transition hover:bg-lime-200">
+          <Link href="/resources" className="inline-flex rounded-full bg-[#007FFF] px-5 py-3 text-sm font-medium text-[#06111F] transition hover:bg-[#168CFF]">
             Browse resources
           </Link>
         }
@@ -32,7 +32,7 @@ export default function GuidesPage() {
         />
         <div id="guide-list" className="grid gap-6 md:grid-cols-2">
           {guideList.map((guide) => (
-            <article key={guide.slug} className="rounded-3xl border border-white/10 bg-[#111214] p-6">
+            <article key={guide.slug} className="premium-card p-6">
               <div className="mb-3 flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-lime-300">
                 <span>{guide.category}</span>
                 <span className="text-[#d8d0c4]">•</span>

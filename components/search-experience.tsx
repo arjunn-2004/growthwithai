@@ -40,7 +40,7 @@ export function SearchExperience() {
           value={query}
           onChange={(event) => setQuery(event.target.value)}
           placeholder="Try “technical SEO” or “AEO”"
-          className="min-h-12 flex-1 rounded-2xl border border-white/10 bg-[#101012] px-4 text-white outline-none focus:border-red-400/70"
+          className="min-h-12 flex-1 rounded-2xl border border-white/10 bg-[#101012] px-4 text-white outline-none focus:border-[#007FFF]/70"
         />
         <button className="button-primary" type="submit">Search →</button>
       </form>

@@ -30,7 +30,7 @@ export default function ResourcesPage() {
             <Link
               key={resource.title}
               href={resource.href}
-              className="rounded-3xl border border-white/10 bg-[#111214] p-6 transition hover:border-lime-400/40"
+              className="premium-card p-6"
             >
               <h2 className="text-2xl font-semibold text-[#f4efe8]">{resource.title}</h2>
               <p className="mt-4 text-[#d8d0c4]">{resource.summary}</p>

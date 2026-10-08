@@ -15,8 +15,8 @@ export default function Home() {
       <section className="hero-section mx-auto flex min-h-[calc(100svh-5rem)] max-w-7xl flex-col justify-center px-5 py-20 sm:px-8 lg:px-12">
         <p className="eyebrow mb-7">SEO · AI SEARCH · ASO · CRO · PERFORMANCE</p>
         <h1 className="hero-title max-w-6xl font-manrope text-[clamp(3.5rem,10vw,8.5rem)] font-semibold leading-[0.96] tracking-[-0.075em]">
-          <span className="block">Optimize Everything{" "}</span>
-          <span className="block text-gradient-red">Digital.</span>
+          <span className="block hero-display">Optimize Everything{" "}</span>
+          <span className="block text-gradient-blue hero-display">Digital.</span>
         </h1>
         <p className="mt-7 font-manrope text-xl font-medium tracking-[-0.03em] text-zinc-300 sm:text-2xl">
           Search. Apps. Content. Performance.

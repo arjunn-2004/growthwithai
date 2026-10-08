@@ -26,10 +26,10 @@ export default function ExamplesPage() {
         <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
           {optimizationExamples.map((example) => (
             <article key={example.type} className="premium-card p-5">
-              <h2 className="text-sm font-semibold leading-6 text-red-300">{example.type}</h2>
+              <h2 className="text-sm font-semibold leading-6 text-lime-300">{example.type}</h2>
               <div className="mt-5 space-y-4">
                 <p className="text-sm leading-6 text-zinc-400"><span className="mb-1 block text-xs uppercase tracking-wider text-zinc-500">Before</span>{example.before}</p>
-                <p className="border-t border-white/10 pt-4 text-sm leading-6 text-white"><span className="mb-1 block text-xs uppercase tracking-wider text-red-300">After</span>{example.after}</p>
+                <p className="border-t border-white/10 pt-4 text-sm leading-6 text-white"><span className="mb-1 block text-xs uppercase tracking-wider text-lime-300">After</span>{example.after}</p>
               </div>
             </article>
           ))}

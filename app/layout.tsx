@@ -1,9 +1,15 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { BackgroundEffects } from "@/components/background-effects";
-import { JsonLd, SiteFooter, SiteHeader } from "@/components/site-shell";
+import { SiteHeader } from "@/components/site-header";
+import { JsonLd, SiteFooter } from "@/components/site-shell";
 import { CursorGlow } from "@/components/cursor-glow";
+import { ReadingProgress } from "@/components/reading-progress";
 import { siteConfig } from "@/lib/site";
+import { Geist } from "next/font/google";
+import { cn } from "@/lib/utils";
+
+const geist = Geist({subsets:['latin'],variable:'--font-sans'});
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
@@ -28,7 +34,7 @@ export const metadata: Metadata = {
     "LLM visibility",
   ],
   openGraph: {
-    title: "GrowthWithAI",
+    title: siteConfig.name,
     description:
       siteConfig.description,
     url: siteConfig.url,
@@ -39,7 +45,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "GrowthWithAI",
+    title: siteConfig.name,
     description:
       siteConfig.description,
   },
@@ -65,10 +71,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   };
 
   return (
-    <html lang="en" className="bg-[#09090b] text-[#f4efe8] antialiased">
+    <html lang="en" className={cn("bg-[#09090b] text-[#f4efe8] antialiased", "font-sans", geist.variable)}>
       <body className="min-h-screen bg-[#09090b] text-[#f4efe8]">
         <JsonLd data={websiteSchema} />
         <JsonLd data={organizationSchema} />
+        <ReadingProgress />
         <CursorGlow />
         <div className="site-backdrop min-h-screen">
           <BackgroundEffects />

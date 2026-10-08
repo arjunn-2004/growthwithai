@@ -96,7 +96,7 @@ export default async function GuideDetailPage({
         <article className="min-w-0 rounded-[2rem] border border-white/10 bg-[#101012] p-6 sm:p-9">
           <nav aria-label="Table of contents" className="mb-10 rounded-2xl border border-white/10 bg-black/35 p-5">
             <h2 className="font-semibold text-white">In this guide</h2>
-            <ol className="mt-3 list-decimal space-y-2 pl-5 text-sm text-zinc-400 marker:text-red-400">
+            <ol className="mt-3 list-decimal space-y-2 pl-5 text-sm text-zinc-400 marker:text-[#007FFF]">
               {article.sections.map((section) => (
                 <li key={section.heading}><a className="hover:text-white" href={`#${articleId(section.heading)}`}>{section.heading}</a></li>
               ))}
@@ -111,7 +111,7 @@ export default async function GuideDetailPage({
                   {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
                 </div>
                 {section.bullets ? (
-                  <ul className="mt-5 list-disc space-y-2 pl-6 leading-7 text-zinc-300 marker:text-red-400">
+                  <ul className="mt-5 list-disc space-y-2 pl-6 leading-7 text-zinc-300 marker:text-[#007FFF]">
                     {section.bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}
                   </ul>
                 ) : null}
@@ -139,12 +139,12 @@ export default async function GuideDetailPage({
             <ul className="mt-4 space-y-4">
               {relatedArticles.map((related) => (
                 <li key={related.slug}>
-                  <Link className="text-sm leading-6 text-zinc-300 transition hover:text-red-300" href={`/guides/${related.slug}`}>{related.title} <span aria-hidden="true">→</span></Link>
+                  <Link className="text-sm leading-6 text-zinc-300 transition hover:text-[#007FFF]" href={`/guides/${related.slug}`}>{related.title} <span aria-hidden="true">→</span></Link>
                 </li>
               ))}
             </ul>
           </div>
-          <Link href="/ai-search" className="block rounded-3xl border border-red-500/20 bg-red-500/[.06] p-5 transition hover:border-red-400/50">
+          <Link href="/ai-search" className="block rounded-3xl border border-[#007FFF]/20 bg-[#007FFF]/[.06] p-5 transition hover:border-[#007FFF]/50">
             <span className="eyebrow">Topic</span>
             <span className="mt-2 block font-semibold text-white">Explore AI Search</span>
             <span className="mt-2 block text-sm leading-6 text-zinc-400">See the complete AEO guide cluster and related learning paths.</span>

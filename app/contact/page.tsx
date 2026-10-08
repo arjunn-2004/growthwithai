@@ -26,7 +26,7 @@ export default function ContactPage() {
               This contact page is for questions about the site and its published material. It is not a strategy-call booking or consulting request form.
             </p>
             <div className="mt-8 space-y-3 text-sm text-[#d8d0c4]">
-              <p>Email: <a className="text-red-300 underline underline-offset-4" href="mailto:hello@growthwithai.com">hello@growthwithai.com</a></p>
+              <p>Email: <a className="text-[#007FFF] underline underline-offset-4" href="mailto:hello@growthwithai.com">hello@growthwithai.com</a></p>
               <p>Location: Remote-first, global</p>
             </div>
           </div>

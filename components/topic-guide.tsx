@@ -35,7 +35,7 @@ export function TopicGuide({ topic }: { topic: TopicGuideKey }) {
           <ol className="mt-6 space-y-4">
             {guide.workflow.map((step, index) => (
               <li className="flex gap-4 rounded-2xl border border-white/10 bg-[#111214] p-5" key={step}>
-                <span className="text-sm font-semibold text-red-300">0{index + 1}</span>
+                <span className="text-sm font-semibold text-lime-300">0{index + 1}</span>
                 <span className="text-sm leading-6 text-zinc-300">{step}</span>
               </li>
             ))}
@@ -59,7 +59,7 @@ export function TopicGuide({ topic }: { topic: TopicGuideKey }) {
         <h2 className="mt-3 text-2xl font-semibold tracking-[-0.04em] text-white">Related articles and topics</h2>
         <div className="mt-6 grid gap-4 md:grid-cols-3">
           {guide.reading.map((item) => (
-            <Link className="premium-card p-5 text-sm font-medium text-white transition hover:text-red-200" href={item.href} key={item.href}>
+            <Link className="premium-card p-5 text-sm font-medium text-white transition hover:text-[#007FFF]" href={item.href} key={item.href}>
               {item.title}
               <span className="card-link mt-4">Read more <span aria-hidden="true">→</span></span>
             </Link>
