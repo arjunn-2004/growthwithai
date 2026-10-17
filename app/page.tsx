@@ -11,43 +11,64 @@ export default function Home() {
 
   return (
     <div className="homepage-shell relative isolate overflow-hidden">
-      <div aria-hidden="true" className="homepage-grid pointer-events-none absolute inset-x-0 top-0 -z-10 h-[900px]" />
-      <section className="hero-section mx-auto flex min-h-[calc(100svh-5rem)] max-w-7xl flex-col justify-center px-5 py-20 sm:px-8 lg:px-12">
-        <p className="eyebrow mb-7">SEO · AI SEARCH · ASO · CRO · PERFORMANCE</p>
-        <h1 className="hero-title max-w-6xl font-manrope text-[clamp(3.5rem,10vw,8.5rem)] font-semibold leading-[0.96] tracking-[-0.075em]">
-          <span className="block hero-display">Optimize Everything{" "}</span>
-          <span className="block text-gradient-blue hero-display">Digital.</span>
-        </h1>
-        <p className="mt-7 font-manrope text-xl font-medium tracking-[-0.03em] text-zinc-300 sm:text-2xl">
-          Search. Apps. Content. Performance.
-        </p>
-        <p className="mt-6 max-w-2xl text-base leading-8 text-zinc-400 sm:text-lg">
-          {siteConfig.description}
-        </p>
-        <div className="mt-9 flex flex-wrap gap-4">
-          <Link href="/guides" className="button-primary">Explore Guides <Arrow /></Link>
-          <Link href="/seo" className="button-secondary">Browse Topics <Arrow /></Link>
-        </div>
-        <div className="mt-16 grid max-w-4xl gap-px overflow-hidden rounded-3xl border border-white/10 bg-white/10 sm:grid-cols-3">
-          {[
-            ["Learn", "In-depth articles and practical guides for digital optimization."],
-            ["Explore", "Seven topic hubs with clear explanations and related reading."],
-            ["Apply", "Educational examples to help connect concepts to real pages."],
-          ].map(([title, description]) => (
-            <div key={title} className="bg-[#09090b]/95 p-5 sm:p-6">
-              <p className="text-sm font-semibold text-white">{title}</p>
-              <p className="mt-2 text-sm leading-6 text-zinc-400">{description}</p>
-            </div>
-          ))}
+      <section className="hero-section neo-hero home-hero-section mx-auto flex min-h-[calc(100svh-5rem)] max-w-7xl flex-col justify-center px-5 py-10 sm:px-8 sm:py-12 lg:px-12">
+        <div className="neo-hero-copy">
+          <p className="eyebrow neo-hero-eyebrow mb-4">A practical guide to digital growth</p>
+          <h1 className="hero-title max-w-6xl text-[clamp(3.5rem,10vw,8.5rem)] font-semibold leading-[0.96] tracking-[-0.075em]">
+            <span className="block hero-display">Optimize Everything</span>
+            <span className="block hero-display">Digital.</span>
+          </h1>
+          <p className="neo-hero-subtitle mt-7 text-xl font-medium tracking-[-0.03em] text-zinc-300 sm:text-2xl">
+            SEO. AI Search. Content. Performance.
+          </p>
+          <p className="neo-hero-description mt-6 max-w-2xl text-base leading-8 text-zinc-400 sm:text-lg">
+            {siteConfig.description}
+          </p>
+          <div className="neo-hero-actions mt-9 flex flex-wrap gap-4">
+            <Link href="/guides" className="button-primary">Explore Guides <Arrow /></Link>
+            <Link href="/seo" className="button-secondary">Browse Topics <Arrow /></Link>
+          </div>
+          <div className="hero-pillar-grid">
+            {[
+              ["Learn", "In-depth articles and practical guides for digital optimization."],
+              ["Explore", "Seven SEO-focused topics with clear explanations and related reading."],
+              ["Apply", "Educational examples to help connect concepts to real pages."],
+            ].map(([title, description]) => (
+              <div key={title}>
+                <p>{title}</p>
+                <span>{description}</span>
+              </div>
+            ))}
+          </div>
+          <p className="neo-hero-note">
+            <span>✓ Practical guidance</span>
+            <span>✓ Seven SEO-focused topics</span>
+            <span>✓ Clear next steps</span>
+          </p>
         </div>
       </section>
+
+      <div className="neo-marquee" aria-hidden="true">
+        <div className="neo-marquee-track">
+          {Array.from({ length: 4 }, (_, groupIndex) => (
+            <span className="neo-marquee-group" key={groupIndex}>
+              {optimizationCategories.map((category) => (
+                <span className="neo-marquee-item" key={category.title}>
+                  <span className="neo-marquee-topic">{category.title}</span>
+                  <b>✳</b>
+                </span>
+              ))}
+            </span>
+          ))}
+        </div>
+      </div>
 
       <ScrollReveal>
         <section id="optimization-categories" className="section-wrap">
           <div className="section-heading">
             <p className="eyebrow">Optimization, in context</p>
-            <h2>Seven disciplines. One clearer digital experience.</h2>
-            <p>Start with the area closest to your challenge. Each topic connects practical fundamentals with useful next steps.</p>
+            <h2>Seven search-focused topics. A clearer path to growth.</h2>
+            <p>Explore SEO, AI search, content and site performance with practical fundamentals and useful next steps.</p>
           </div>
           <div className="category-grid">
             {optimizationCategories.map((category, index) => (
@@ -163,7 +184,7 @@ export default function Home() {
         <section id="about" className="section-wrap about-section">
           <p className="eyebrow">About GrowthWithAI</p>
           <h2>Clear, useful information for better digital decisions.</h2>
-          <p>GrowthWithAI is an independent digital optimization publication. Explore detailed topic hubs, practical guides and educational examples across search, apps, content, performance, user experience and conversion.</p>
+          <p>GrowthWithAI is an independent search optimization publication. Explore practical guides and educational examples across SEO, AI search, content optimization, keyword research and website performance.</p>
           <Link href="/about" className="text-link">More about us <Arrow /></Link>
         </section>
       </ScrollReveal>

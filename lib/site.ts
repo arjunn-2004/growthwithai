@@ -1,8 +1,8 @@
 export const siteConfig = {
   name: "GrowthWithAI",
-  tagline: "Optimize Everything Digital.",
+  tagline: "SEO, Search & Content Optimization.",
   description:
-    "Practical articles and in-depth guides on search, apps, content, user experience, performance and conversion.",
+    "Practical articles and in-depth guides on SEO, AI search, content optimization, keyword research and website performance.",
   url: "https://growthwithai.com",
   email: "hello@growthwithai.com",
   defaultImage: "/og-image.svg",
@@ -36,25 +36,23 @@ export const exploreGroups = [
     ],
   },
   {
-    title: "Optimization",
+    title: "SEO Foundations",
     links: [
-      { href: "/aso", label: "ASO" },
-      { href: "/performance", label: "Performance" },
-      { href: "/cro", label: "CRO" },
-      { href: "/ux", label: "UX" },
-      { href: "/content", label: "Content" },
+      { href: "/guides/keyword-research", label: "Keyword Research" },
+      { href: "/content", label: "Content Optimization" },
+      { href: "/performance", label: "Performance Optimization" },
     ],
   },
 ];
 
 export const optimizationCategories = [
-  { title: "SEO", description: "Search visibility", href: "/seo", detail: "Technical foundations, useful content and sound information architecture." },
-  { title: "AI Search", description: "Answer visibility", href: "/ai-search", detail: "Answer Engine Optimization, generative search and clear, citable content." },
-  { title: "ASO", description: "App visibility", href: "/aso", detail: "App store discovery, listing clarity and a stronger match to user intent." },
-  { title: "Performance", description: "Speed and Core Web Vitals", href: "/performance", detail: "Practical ways to improve loading, responsiveness and visual stability." },
-  { title: "UX", description: "User experience", href: "/ux", detail: "Make digital journeys more accessible, understandable and useful." },
-  { title: "CRO", description: "Conversion optimization", href: "/cro", detail: "Align page intent, messaging and actions without adding friction." },
-  { title: "Content", description: "Content quality and relevance", href: "/content", detail: "Create distinct, well-structured content that meets a real need." },
+  { title: "SEO", description: "Search engine optimization", href: "/seo", detail: "Build a strong foundation with technical SEO, on-page improvements and clear site structure." },
+  { title: "AEO", description: "Answer engine optimization", href: "/ai-search", detail: "Make useful, well-supported answers easier for answer engines to understand and surface." },
+  { title: "GEO", description: "Generative engine optimization", href: "/ai-search", detail: "Improve how your expertise is understood and represented in generative search." },
+  { title: "Content Optimization", description: "Helpful, search-ready content", href: "/content", detail: "Create clear, relevant content that meets search intent and answers real questions." },
+  { title: "Keyword Research", description: "Search terms and intent", href: "/guides/keyword-research", detail: "Discover the language people use and turn it into a focused content plan." },
+  { title: "Performance Optimization", description: "Speed and Core Web Vitals", href: "/performance", detail: "Improve loading, responsiveness and visual stability as part of technical SEO." },
+  { title: "Technical SEO", description: "Crawlability and indexation", href: "/seo#technical-seo", detail: "Help search engines crawl, understand and index the important pages on your site." },
 ];
 
 export const toolIdeas = [

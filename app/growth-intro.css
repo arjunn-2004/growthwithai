@@ -1,0 +1,107 @@
+.intro-loader {
+  position: fixed;
+  z-index: 2147483647;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: #050506;
+  color: #f4efe8;
+  opacity: 1;
+}
+
+.intro-loader.is-leaving {
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+
+.intro-loader-content {
+  display: flex;
+  width: min(90vw, 39rem);
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.intro-loader-title {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: center;
+  gap: 0.2em;
+  margin: 0;
+  color: #f4efe8;
+  font-family: "Cabinet Grotesk", sans-serif;
+  font-size: clamp(2rem, 5.2vw, 3.8rem);
+  font-weight: 800;
+  letter-spacing: -0.055em;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.intro-loader-accent {
+  padding: 0.02em 0.04em 0.08em 0;
+  background: linear-gradient(100deg, #007fff, #9878ff);
+  background-clip: text;
+  color: transparent;
+}
+
+.intro-loader-progress {
+  width: min(13rem, 70vw);
+  height: 2px;
+  margin-top: 1.75rem;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.intro-loader-progress span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, #007fff, #9878ff);
+  transform: scaleX(0);
+  transform-origin: left;
+  animation: intro-loader-progress 3s linear forwards;
+}
+
+.intro-loader-status {
+  margin: 1rem 0 0;
+  color: rgba(244, 239, 232, 0.55);
+  font-family: "SFMono-Regular", Consolas, monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+@keyframes intro-loader-progress {
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@media (max-width: 480px) {
+  .intro-loader-title {
+    gap: 0.16em;
+    font-size: clamp(1.65rem, 8vw, 2.3rem);
+    letter-spacing: -0.06em;
+  }
+
+  .intro-loader-progress {
+    margin-top: 1.4rem;
+  }
+}
+
+html[data-theme="yellow"] .intro-loader .intro-loader-title {
+  color: #f4efe8;
+}
+
+html[data-theme="yellow"] .intro-loader .intro-loader-status {
+  color: rgba(244, 239, 232, 0.55);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .intro-loader.is-leaving {
+    transition: none;
+  }
+}

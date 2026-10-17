@@ -113,26 +113,20 @@ export function SiteFooter() {
           </ul>
         </div>
 
-        <div>
-          <h3 className="mb-4 text-sm uppercase tracking-[0.2em] text-[#f4efe8]">Contact</h3>
-          <ul className="space-y-3 text-sm text-[#d8d0c4]">
-            <li>
-              <a href={`mailto:${siteConfig.email}`} className="nav-underline hover:text-[#f4efe8]">
-                {siteConfig.email}
-              </a>
-            </li>
-            <li>
-              <Link href="/resources" className="nav-underline hover:text-[#f4efe8]">
-                Resources
-              </Link>
-            </li>
-          </ul>
+        <div className="flex items-start lg:justify-end">
+          <SocialFlipButton orientation="horizontal" />
         </div>
       </div>
       <div className="border-t border-white/10">
-        <div className="mx-auto flex max-w-7xl flex-col gap-4 px-4 py-5 text-sm text-[#d8d0c4] sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
-          <p>© 2026 {siteConfig.name}. Built for digital growth and optimization.</p>
-          <SocialFlipButton className="justify-end" />
+        <div className="mx-auto flex max-w-7xl flex-col items-center gap-6 px-4 py-10 text-center text-sm text-[#d8d0c4] sm:px-6 lg:px-8">
+          <p
+            aria-hidden="true"
+            className="footer-wordmark w-full whitespace-nowrap text-[clamp(1.35rem,8vw,7.5rem)] normal-case leading-[0.78] tracking-[-0.025em] text-white/[0.09]"
+          >
+            <span>Growth</span>
+            <span className="ml-[-0.07em]">With<span className="brand-ai-accent">AI</span></span>
+          </p>
+          <p className="text-xs">© 2026 {siteConfig.name}. Built for digital growth and optimization.</p>
         </div>
       </div>
     </footer>

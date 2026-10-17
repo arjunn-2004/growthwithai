@@ -23,6 +23,18 @@ const stars = [
   { x: 61, y: 87, size: 2, duration: 35, delay: -19 },
   { x: 73, y: 52, size: 3, duration: 27, delay: -28 },
   { x: 91, y: 77, size: 2, duration: 34, delay: -14 },
+  { x: 3, y: 48, size: 2, duration: 30, delay: -17 },
+  { x: 16, y: 28, size: 2, duration: 36, delay: -8 },
+  { x: 28, y: 96, size: 2, duration: 32, delay: -26 },
+  { x: 34, y: 14, size: 2, duration: 27, delay: -2 },
+  { x: 42, y: 67, size: 2, duration: 39, delay: -15 },
+  { x: 54, y: 31, size: 3, duration: 34, delay: -30 },
+  { x: 67, y: 8, size: 2, duration: 29, delay: -10 },
+  { x: 78, y: 73, size: 2, duration: 37, delay: -22 },
+  { x: 84, y: 45, size: 2, duration: 31, delay: -5 },
+  { x: 97, y: 12, size: 2, duration: 35, delay: -19 },
+  { x: 11, y: 55, size: 2, duration: 33, delay: -28 },
+  { x: 57, y: 96, size: 2, duration: 28, delay: -12 },
 ];
 
 export function BackgroundEffects() {
@@ -39,8 +51,6 @@ export function BackgroundEffects() {
 
         return <span className="background-star" key={index} style={style} />;
       })}
-      <span className="background-orb background-orb-primary" />
-      <span className="background-orb background-orb-secondary" />
     </div>
   );
 }

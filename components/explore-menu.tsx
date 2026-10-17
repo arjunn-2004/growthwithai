@@ -41,7 +41,7 @@ export function ExploreMenu() {
       onKeyDown={closeOnEscape}
       ref={menuRef}
     >
-      <summary className="nav-underline flex cursor-pointer list-none items-center gap-1.5 transition hover:text-white">
+      <summary className="nav-underline flex cursor-pointer list-none items-center gap-1.5 transition">
         Explore <span aria-hidden="true" className="text-xs">▾</span>
       </summary>
       <div className="mega-menu absolute left-0 top-full z-50 mt-5 grid w-[min(760px,90vw)] grid-cols-3 gap-8 rounded-3xl border border-white/10 bg-[#0d0d0f]/[.98] p-7 shadow-2xl backdrop-blur-2xl">

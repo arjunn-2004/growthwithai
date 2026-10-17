@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import "./neo-brutalist-theme.css";
+import "./growth-intro.css";
 import { BackgroundEffects } from "@/components/background-effects";
 import { SiteHeader } from "@/components/site-header";
 import { JsonLd, SiteFooter } from "@/components/site-shell";
 import { CursorGlow } from "@/components/cursor-glow";
 import { ReadingProgress } from "@/components/reading-progress";
+import { SiteScrollbar } from "@/components/site-scrollbar";
+import { GrowthIntro } from "@/components/growth-intro";
 import { siteConfig } from "@/lib/site";
-import { Geist } from "next/font/google";
-import { cn } from "@/lib/utils";
-
-const geist = Geist({subsets:['latin'],variable:'--font-sans'});
+import Script from "next/script";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
@@ -71,12 +72,22 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   };
 
   return (
-    <html lang="en" className={cn("bg-[#09090b] text-[#f4efe8] antialiased", "font-sans", geist.variable)}>
-      <body className="min-h-screen bg-[#09090b] text-[#f4efe8]">
+    <html
+      lang="en"
+      data-theme="black"
+      suppressHydrationWarning
+      className="bg-[#09090b] text-[#f4efe8] antialiased"
+    >
+      <body id="site-scroll-content" className="min-h-screen bg-[#09090b] text-[#f4efe8]">
+        <GrowthIntro />
+        <Script id="theme-preference" strategy="beforeInteractive">
+          {`try { const theme = localStorage.getItem("growthwithai-theme"); document.documentElement.dataset.theme = theme === "yellow" ? "yellow" : "black"; } catch (error) { console.error("Unable to read the saved theme preference.", error); document.documentElement.dataset.theme = "black"; }`}
+        </Script>
         <JsonLd data={websiteSchema} />
         <JsonLd data={organizationSchema} />
         <ReadingProgress />
         <CursorGlow />
+        <SiteScrollbar />
         <div className="site-backdrop min-h-screen">
           <BackgroundEffects />
           <SiteHeader />

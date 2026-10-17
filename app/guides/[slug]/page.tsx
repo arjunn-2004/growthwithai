@@ -82,7 +82,7 @@ export default async function GuideDetailPage({
       ]} />
       <header className="mx-auto max-w-5xl px-4 pb-10 pt-8 sm:px-6 lg:px-8">
         <p className="eyebrow">{article.category}</p>
-        <h1 className="mt-4 max-w-4xl font-manrope text-4xl font-semibold leading-tight tracking-[-0.06em] text-white sm:text-5xl lg:text-6xl">{article.title}</h1>
+        <h1 className="mt-4 max-w-4xl text-4xl font-semibold leading-tight tracking-[-0.06em] text-white sm:text-5xl lg:text-6xl">{article.title}</h1>
         <p className="mt-5 max-w-3xl text-lg leading-8 text-zinc-400">{article.description}</p>
         <div className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm text-zinc-400">
           <span>By {siteConfig.name}</span>
@@ -106,7 +106,7 @@ export default async function GuideDetailPage({
           <div className="space-y-10">
             {article.sections.map((section) => (
               <section key={section.heading} id={articleId(section.heading)} className="scroll-mt-28">
-                <h2 className="font-manrope text-2xl font-semibold tracking-tight text-white sm:text-3xl">{section.heading}</h2>
+                <h2 className="text-2xl font-semibold tracking-tight text-white sm:text-3xl">{section.heading}</h2>
                 <div className="mt-4 space-y-4 text-[1.02rem] leading-8 text-zinc-300">
                   {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
                 </div>
@@ -120,7 +120,7 @@ export default async function GuideDetailPage({
           </div>
 
           <section id="references" className="mt-12 border-t border-white/10 pt-8">
-            <h2 className="font-manrope text-2xl font-semibold text-white">References</h2>
+            <h2 className="text-2xl font-semibold text-white">References</h2>
             <ul className="mt-4 space-y-3 text-sm text-zinc-400">
               {article.references.map((reference) => (
                 <li key={reference.href}>
