@@ -36,7 +36,7 @@ export function GrowthIntro() {
         <div className="intro-loader-title">
           <span>GrowthWith</span>
           <span className="intro-loader-accent">AI</span>
-        </h1>
+        </div>
         <div
           className="intro-loader-progress"
           role="progressbar"
