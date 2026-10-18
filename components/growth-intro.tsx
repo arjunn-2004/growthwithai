@@ -33,7 +33,7 @@ export function GrowthIntro() {
   return (
     <div className={`intro-loader${isLeaving ? " is-leaving" : ""}`}>
       <div className="intro-loader-content">
-        <h1 className="intro-loader-title">
+        <div className="intro-loader-title">
           <span>GrowthWith</span>
           <span className="intro-loader-accent">AI</span>
         </h1>
