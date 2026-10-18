@@ -72,7 +72,11 @@ export default function Home() {
           </div>
           <div className="category-grid">
             {optimizationCategories.map((category, index) => (
-              <Link className="premium-card category-card" href={category.href} key={category.title}>
+              <Link
+                className="premium-card category-card"
+                href={category.href}
+                key={category.title}
+              >
                 <span className="card-index">0{index + 1}</span>
                 <h3>{category.title}</h3>
                 <p className="category-label">{category.description}</p>
