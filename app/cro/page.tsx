@@ -24,7 +24,7 @@ export default function CroPage() {
     description: "Improve conversion quality with stronger messaging, cleaner paths, better UX, and smarter testing models for digital growth.",
     author: { "@type": "Organization", name: "GrowthWithAI" },
     publisher: { "@type": "Organization", name: "GrowthWithAI" },
-    mainEntityOfPage: "https://growthwithai.com/cro",
+    mainEntityOfPage: "https://growthwithai.pages.dev//cro",
   };
 
   return (

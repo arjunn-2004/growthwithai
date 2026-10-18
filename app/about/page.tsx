@@ -20,7 +20,7 @@ export default function AboutPage() {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "GrowthWithAI",
-    url: "https://growthwithai.com",
+    url: "https://growthwithai.pages.dev/",
     email: "hello@growthwithai.com",
     description:
       "GrowthWithAI is an independent digital optimization publication covering search, apps, content, user experience, performance and conversion.",

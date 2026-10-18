@@ -70,7 +70,7 @@ export default async function ExampleDetailPage({
     description: detail.summary,
     author: { "@type": "Organization", name: "GrowthWithAI" },
     publisher: { "@type": "Organization", name: "GrowthWithAI" },
-    mainEntityOfPage: `https://growthwithai.com/examples/${example.slug}`,
+    mainEntityOfPage: `https://growthwithai.pages.dev//examples/${example.slug}`,
   };
 
   return (

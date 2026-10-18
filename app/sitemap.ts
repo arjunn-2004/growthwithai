@@ -4,7 +4,7 @@ import { exampleList, guideList } from "@/lib/site";
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://growthwithai.com";
+  const baseUrl = "https://growthwithai.pages.dev";
   const routes = [
     "",
     "/seo",

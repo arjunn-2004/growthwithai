@@ -3,7 +3,7 @@ export const siteConfig = {
   tagline: "SEO, Search & Content Optimization.",
   description:
     "Practical articles and in-depth guides on SEO, AI search, content optimization, keyword research and website performance.",
-  url: "https://growthwithai.com",
+  url: "https://growthwithai.pages.dev",
   email: "hello@growthwithai.com",
   defaultImage: "/og-image.svg",
 };

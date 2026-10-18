@@ -8,7 +8,7 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://growthwithai.com/sitemap.xml",
-    host: "https://growthwithai.com",
+    sitemap: "https://growthwithai.pages.dev/sitemap.xml",
+    host: "https://growthwithai.pages.dev",
   };
 }

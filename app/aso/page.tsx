@@ -24,7 +24,7 @@ export default function AsoPage() {
     description: "Improve app discoverability, conversion intent, and store listing quality with ASO frameworks for apps and digital products.",
     author: { "@type": "Organization", name: "GrowthWithAI" },
     publisher: { "@type": "Organization", name: "GrowthWithAI" },
-    mainEntityOfPage: "https://growthwithai.com/aso",
+    mainEntityOfPage: "https://growthwithai.pages.dev//aso",
   };
 
   return (

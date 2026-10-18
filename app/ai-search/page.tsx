@@ -26,9 +26,9 @@ export default function AiSearchPage() {
     mainEntity: guideArticles.filter((guide) => guide.category === "AI Search").map((guide) => ({
       "@type": "Article",
       headline: guide.title,
-      url: `https://growthwithai.com/guides/${guide.slug}`,
+      url: `https://growthwithai.pages.dev//guides/${guide.slug}`,
     })),
-    mainEntityOfPage: "https://growthwithai.com/ai-search",
+    mainEntityOfPage: "https://growthwithai.pages.dev//ai-search",
   };
 
   return (
