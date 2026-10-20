@@ -84,6 +84,20 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     >
       <body id="site-scroll-content" className="min-h-screen bg-[#09090b] text-[#f4efe8]">
         <GrowthIntro />
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-695VKV6CBK"
+          strategy="afterInteractive"
+        />
+
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+
+            gtag('config', 'G-695VKV6CBK');
+          `}
+        </Script>
         <Script id="theme-preference" strategy="beforeInteractive">
           {`try { const theme = localStorage.getItem("growthwithai-theme"); document.documentElement.dataset.theme = theme === "yellow" ? "yellow" : "black"; } catch (error) { console.error("Unable to read the saved theme preference.", error); document.documentElement.dataset.theme = "black"; }`}
         </Script>
