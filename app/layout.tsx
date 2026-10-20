@@ -18,8 +18,12 @@ export const metadata: Metadata = {
     default: `${siteConfig.name} | Digital Optimization Guides & Tools`,
     template: `%s | ${siteConfig.name}`,
   },
-  description:
-    siteConfig.description,
+  description: siteConfig.description,
+  
+  verification: {
+  google: "R3JZiAQqQB2iBHS2rFfaxRYZ07KOsnmoRIhdrHOhsds",
+  },
+  
   alternates: {
     canonical: "/",
   },
