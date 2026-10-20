@@ -108,13 +108,27 @@ export default async function GuideDetailPage({
               <section key={section.heading} id={articleId(section.heading)} className="scroll-mt-28">
                 <h2 className="text-2xl font-semibold tracking-tight text-white sm:text-3xl">{section.heading}</h2>
                 <div className="mt-4 space-y-4 text-[1.02rem] leading-8 text-zinc-300">
-                  {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+                  {section.paragraphs.map((paragraph) => 
+                  <p key={paragraph}>{paragraph}</p>)}
                 </div>
                 {section.bullets ? (
                   <ul className="mt-5 list-disc space-y-2 pl-6 leading-7 text-zinc-300 marker:text-[#007FFF]">
                     {section.bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}
                   </ul>
                 ) : null}
+                {section.links?.length ? (
+                <div className="mt-5 flex flex-col gap-2">
+                  {section.links.map((link) => (
+                    <Link
+                      key={link.href}
+                      href={link.href}
+                      className="text-sm font-medium text-[#007FFF] transition hover:text-white"
+                    >
+                      {link.label} <span aria-hidden="true">→</span>
+                    </Link>
+                  ))}
+                </div>
+              ) : null}
               </section>
             ))}
           </div>

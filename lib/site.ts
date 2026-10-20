@@ -78,9 +78,10 @@ export const guideList: Guide[] = [
   {
     slug: "answer-engine-optimization",
     title: "Answer Engine Optimization (AEO): A Practical Beginner's Guide",
-    summary: "Learn how AEO differs from traditional SEO, how answer engines work, and how to structure clear, useful content for modern search and AI-powered discovery.",
+    summary:
+      "Learn what Answer Engine Optimization is, how it differs from SEO, how answer engines work, and practical ways to improve content for AI-powered search.",
     category: "AI Search",
-    readingTime: "6 min read",
+    readingTime: "9 min read",
     difficulty: "Beginner",
   },
   {
