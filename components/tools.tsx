@@ -53,7 +53,7 @@ export function SerpPreviewTool() {
 }
 
 export function UTMBuilderTool() {
-  const [baseUrl, setBaseUrl] = useState("https://growthwithai.pages.dev//seo");
+  const [baseUrl, setBaseUrl] = useState("https://growthwithai.pages.dev/seo");
   const [source, setSource] = useState("newsletter");
   const [medium, setMedium] = useState("email");
   const [campaign, setCampaign] = useState("seo-launch");

@@ -24,7 +24,7 @@ export default function UxPage() {
     description: "Improve digital product clarity, flow, usefulness, and trust with better UX systems and stronger interface decisions.",
     author: { "@type": "Organization", name: "GrowthWithAI" },
     publisher: { "@type": "Organization", name: "GrowthWithAI" },
-    mainEntityOfPage: "https://growthwithai.pages.dev//ux",
+    mainEntityOfPage: "https://growthwithai.pages.dev/ux",
   };
 
   return (

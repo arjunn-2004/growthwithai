@@ -24,7 +24,7 @@ export default function PerformancePage() {
     description: "Improve site speed, user experience, and Core Web Vitals to support search visibility, retention, and conversion quality.",
     author: { "@type": "Organization", name: "GrowthWithAI" },
     publisher: { "@type": "Organization", name: "GrowthWithAI" },
-    mainEntityOfPage: "https://growthwithai.pages.dev//performance",
+    mainEntityOfPage: "https://growthwithai.pages.dev/performance",
   };
 
   return (

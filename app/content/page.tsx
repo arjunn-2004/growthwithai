@@ -24,7 +24,7 @@ export default function ContentPage() {
     description: "Build useful content systems that combine search intent, answer quality, clarity, and conversion-ready structure.",
     author: { "@type": "Organization", name: "GrowthWithAI" },
     publisher: { "@type": "Organization", name: "GrowthWithAI" },
-    mainEntityOfPage: "https://growthwithai.pages.dev//content",
+    mainEntityOfPage: "https://growthwithai.pages.dev/content",
   };
 
   return (

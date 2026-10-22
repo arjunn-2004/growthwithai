@@ -33,10 +33,10 @@ export default function SeoPage() {
       name: "GrowthWithAI",
       logo: {
         "@type": "ImageObject",
-        url: "https://growthwithai.pages.dev//logo.png",
+        url: "https://growthwithai.pages.dev/logo.png",
       },
     },
-    mainEntityOfPage: "https://growthwithai.pages.dev//seo",
+    mainEntityOfPage: "https://growthwithai.pages.dev/seo",
   };
 
   return (
