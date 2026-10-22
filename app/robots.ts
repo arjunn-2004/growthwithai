@@ -9,6 +9,5 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
     },
     sitemap: "https://growthwithai.pages.dev/sitemap.xml",
-    host: "https://growthwithai.pages.dev",
   };
 }
