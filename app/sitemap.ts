@@ -5,7 +5,8 @@ export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://growthwithai.pages.dev";
-  const routes = [
+
+  const staticRoutes = [
     "",
     "/seo",
     "/ai-search",
@@ -19,12 +20,26 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/resources",
     "/about",
     "/contact",
-    ...guideList.map((guide) => `/guides/${guide.slug}`),
-    ...exampleList.map((example) => `/examples/${example.slug}`),
   ];
 
-  return routes.map((route) => ({
-    url: route ? `${baseUrl}${route}/` : baseUrl,
-    lastModified: new Date(guide.updatedAt),
+  const staticPages = staticRoutes.map((route) => ({
+    url: route ? `${baseUrl}${route}/` : `${baseUrl}/`,
+    lastModified: new Date("2026-10-24T00:00:00.000Z"),
   }));
+
+  const guidePages = guideList.map((guide) => ({
+    url: `${baseUrl}/guides/${guide.slug}/`,
+    lastModified: new Date("2026-10-24T00:00:00.000Z"),
+  }));
+
+  const examplePages = exampleList.map((example) => ({
+    url: `${baseUrl}/examples/${example.slug}/`,
+    lastModified: new Date("2026-10-24T00:00:00.000Z"),
+  }));
+
+  return [
+    ...staticPages,
+    ...guidePages,
+    ...examplePages,
+  ];
 }
