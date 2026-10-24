@@ -13,17 +13,20 @@ export default function Home() {
     <div className="homepage-shell relative isolate overflow-hidden">
       <section className="hero-section neo-hero home-hero-section mx-auto flex min-h-[calc(100svh-5rem)] max-w-7xl flex-col justify-center px-5 py-10 sm:px-8 sm:py-12 lg:px-12">
         <div className="neo-hero-copy">
-          <p className="eyebrow neo-hero-eyebrow mb-4">A practical guide to digital growth</p>
+          <p className="eyebrow neo-hero-eyebrow mb-4">Master modern digital growth</p>
           <h1 className="hero-title max-w-6xl text-[clamp(3.5rem,10vw,8.5rem)] font-semibold leading-[0.96] tracking-[-0.075em]">
             <span className="block hero-display">Optimize Everything</span>
             <span className="block hero-display">Digital.</span>
           </h1>
+
           <p className="neo-hero-subtitle mt-7 text-xl font-medium tracking-[-0.03em] text-zinc-300 sm:text-2xl">
-            SEO. AI Search. Content. Performance.
+            SEO. AI Search. ASO. Content. CRO. UX. Performance.
           </p>
+          
           <p className="neo-hero-description mt-6 max-w-2xl text-base leading-8 text-zinc-400 sm:text-lg">
             {siteConfig.description}
           </p>
+
           <div className="neo-hero-actions mt-9 flex flex-wrap gap-4">
             <Link href="/guides" className="button-primary">Explore Guides <Arrow /></Link>
             <Link href="/seo" className="button-secondary">Browse Topics <Arrow /></Link>
