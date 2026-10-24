@@ -20,7 +20,7 @@ const seoPrinciples = [
 export default function SeoPage() {
   const schema = {
     "@context": "https://schema.org",
-    "@type": "Article",
+    "@type": "CollectionPage",
     headline: "SEO Strategy and Technical Search Optimization",
     description:
       "Learn practical SEO strategy, technical SEO, on-page optimization, internal linking, schema, and content systems for better digital visibility.",

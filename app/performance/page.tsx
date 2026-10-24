@@ -19,7 +19,7 @@ const performanceAreas = [
 export default function PerformancePage() {
   const schema = {
     "@context": "https://schema.org",
-    "@type": "Article",
+    "@type": "CollectionPage",
     headline: "Performance Optimization and Core Web Vitals",
     description: "Improve site speed, user experience, and Core Web Vitals to support search visibility, retention, and conversion quality.",
     author: { "@type": "Organization", name: "GrowthWithAI" },

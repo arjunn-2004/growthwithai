@@ -19,7 +19,7 @@ const asoFocus = [
 export default function AsoPage() {
   const schema = {
     "@context": "https://schema.org",
-    "@type": "Article",
+    "@type": "CollectionPage",
     headline: "App Store Optimization and App Visibility",
     description: "Improve app discoverability, conversion intent, and store listing quality with ASO frameworks for apps and digital products.",
     author: { "@type": "Organization", name: "GrowthWithAI" },

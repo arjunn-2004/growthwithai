@@ -19,7 +19,7 @@ const croPrinciples = [
 export default function CroPage() {
   const schema = {
     "@context": "https://schema.org",
-    "@type": "Article",
+    "@type": "CollectionPage",
     headline: "Conversion Rate Optimization and Growth Testing",
     description: "Improve conversion quality with stronger messaging, cleaner paths, better UX, and smarter testing models for digital growth.",
     author: { "@type": "Organization", name: "GrowthWithAI" },

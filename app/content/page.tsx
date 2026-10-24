@@ -19,7 +19,7 @@ const contentLevers = [
 export default function ContentPage() {
   const schema = {
     "@context": "https://schema.org",
-    "@type": "Article",
+    "@type": "CollectionPage",
     headline: "Content Optimization and Search Intent Strategy",
     description: "Build useful content systems that combine search intent, answer quality, clarity, and conversion-ready structure.",
     author: { "@type": "Organization", name: "GrowthWithAI" },

@@ -19,7 +19,7 @@ const uxSignals = [
 export default function UxPage() {
   const schema = {
     "@context": "https://schema.org",
-    "@type": "Article",
+    "@type": "CollectionPage",
     headline: "UX Strategy and Interface Optimization",
     description: "Improve digital product clarity, flow, usefulness, and trust with better UX systems and stronger interface decisions.",
     author: { "@type": "Organization", name: "GrowthWithAI" },

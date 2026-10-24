@@ -67,7 +67,7 @@ export default async function GuideDetailPage({
     dateModified: article.updatedAt,
     author: { "@type": "Organization", name: siteConfig.name, url: siteConfig.url },
     publisher: { "@type": "Organization", name: siteConfig.name, url: siteConfig.url },
-    mainEntityOfPage: { "@type": "WebPage", "@id": canonical },
+    mainEntityOfPage: { "@type": "CollectionPage", "@id": canonical },
     articleSection: article.category,
     timeRequired: `PT${Number.parseInt(article.readingTime, 10)}M`,
   };
