@@ -454,8 +454,7 @@ export default function SeoPage() {
             </h3>
 
             <p className="mt-3 leading-7 text-zinc-400">
-              Search Console helps show how a site appears and performs in
-              Google Search.
+              Search Console helps show how a site appears and performs in Google Search.
             </p>
 
             <ul className="mt-5 space-y-2 text-zinc-400">
@@ -477,8 +476,7 @@ export default function SeoPage() {
             </h3>
 
             <p className="mt-3 leading-7 text-zinc-400">
-              Analytics helps explain what users do after arriving on the
-              website.
+              Analytics helps explain what users do after arriving on the website.
             </p>
 
             <ul className="mt-5 space-y-2 text-zinc-400">
@@ -497,8 +495,7 @@ export default function SeoPage() {
             <strong className="text-white">
               A useful distinction:
             </strong>{" "}
-            Search Console shows how people found the site through Google
-            Search, while Analytics helps explain what they did after landing.
+            Search Console shows how people found the site through Google Search, while Analytics helps explain what they did after landing.
           </p>
         </div>
       </section>
