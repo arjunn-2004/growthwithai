@@ -2,12 +2,17 @@ import Link from "next/link";
 import { Breadcrumbs, PageHero } from "@/components/site-shell";
 import { makeMetadata, toolIdeas } from "@/lib/site";
 
-export const metadata = makeMetadata(
+export const metadata = { 
+  makeMetadata(
   "Digital Optimization Tools — Coming Soon",
   "Seven planned digital optimization tools are in development. In the meantime, explore practical articles and detailed topic guides.",
   "/tools",
 );
-
+ robots: {
+    index: false,
+    follow: true,
+  },
+},
 export default function ToolsPage() {
   return (
     <>

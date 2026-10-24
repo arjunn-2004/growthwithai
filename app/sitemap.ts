@@ -14,8 +14,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/cro",
     "/ux",
     "/content",
-    "/tools",
-    "/labs",
     "/guides",
     "/examples",
     "/resources",
