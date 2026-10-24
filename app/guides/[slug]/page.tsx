@@ -57,6 +57,19 @@ export default async function GuideDetailPage({
   const relatedArticles = article.related
     .map((relatedSlug) => guideArticles.find((guide) => guide.slug === relatedSlug))
     .filter((related): related is (typeof guideArticles)[number] => Boolean(related));
+    
+    const topicLink =
+    article.category === "AI Search"
+      ? {
+          href: "/ai-search",
+          label: "Explore AI Search",
+          description: "See the complete AEO guide cluster and related learning paths.",
+        }
+      : {
+          href: "/seo",
+          label: "Explore SEO",
+          description: "Explore SEO foundations, technical SEO, on-page optimization and related guides.",
+        };
 
   const schema = {
     "@context": "https://schema.org",
@@ -158,10 +171,12 @@ export default async function GuideDetailPage({
               ))}
             </ul>
           </div>
-          <Link href="/ai-search" className="block rounded-3xl border border-[#007FFF]/20 bg-[#007FFF]/[.06] p-5 transition hover:border-[#007FFF]/50">
+          <Link 
+            href={topicLink.href}
+            className="block rounded-3xl border border-[#007FFF]/20 bg-[#007FFF]/[.06] p-5 transition hover:border-[#007FFF]/50">
             <span className="eyebrow">Topic</span>
-            <span className="mt-2 block font-semibold text-white">Explore AI Search</span>
-            <span className="mt-2 block text-sm leading-6 text-zinc-400">See the complete AEO guide cluster and related learning paths.</span>
+            <span className="mt-2 block font-semibold text-white">{topicLink.label}</span>
+            <span className="mt-2 block text-sm leading-6 text-zinc-400">{topicLink.description}</span>
           </Link>
         </aside>
       </div>
