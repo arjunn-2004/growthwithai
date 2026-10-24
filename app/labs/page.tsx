@@ -3,16 +3,17 @@ import { Breadcrumbs, PageHero } from "@/components/site-shell";
 import { makeMetadata } from "@/lib/site";
 
 export const metadata = { 
-  makeMetadata(
+  ...makeMetadata(
   "GrowthWithAI Labs — Coming Soon",
   "GrowthWithAI Labs is not active yet. Explore evidence-aware articles and detailed guides on digital optimization.",
   "/labs",
-);
-  robots: {
-    index: false,
-    follow: true,
+  ),
+    robots: {
+      index: false,
+      follow: true,
   },
-}  
+};
+
 export default function LabsPage() {
   return (
     <>
