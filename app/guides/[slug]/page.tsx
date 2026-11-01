@@ -57,19 +57,41 @@ export default async function GuideDetailPage({
   const relatedArticles = article.related
     .map((relatedSlug) => guideArticles.find((guide) => guide.slug === relatedSlug))
     .filter((related): related is (typeof guideArticles)[number] => Boolean(related));
-    
-    const topicLink =
-    article.category === "AI Search"
-      ? {
-          href: "/ai-search",
-          label: "Explore AI Search",
-          description: "See the complete AEO guide cluster and related learning paths.",
-        }
-      : {
-          href: "/seo",
-          label: "Explore SEO",
-          description: "Explore SEO foundations, technical SEO, on-page optimization and related guides.",
-        };
+
+  const seoTopicLinks: Record<string, { href: string; label: string; description: string }> = {
+    "technical-seo": {
+      href: "/seo/technical-seo/",
+      label: "Explore Technical SEO",
+      description: "Browse the technical SEO topic hub and its core areas.",
+    },
+    "on-page-seo": {
+      href: "/seo/on-page-seo/",
+      label: "Explore On-Page SEO",
+      description: "Browse the on-page SEO topic hub and its page-level resources.",
+    },
+    "keyword-research": {
+      href: "/seo/keyword-research/",
+      label: "Explore Keyword Research",
+      description: "Browse the keyword research hub and its planning resources.",
+    },
+    "search-intent": {
+      href: "/seo/keyword-research/",
+      label: "Explore Keyword Research",
+      description: "Explore how search intent fits into keyword research and content planning.",
+    },
+  };
+  const topicLink = article.category === "AI Search"
+    ? {
+        href: "/ai-search",
+        label: "Explore AI Search",
+        description: "See the complete AEO guide cluster and related learning paths.",
+      }
+    : seoTopicLinks[article.slug] ?? {
+        href: "/seo",
+        label: "Explore SEO",
+        description: "Explore the SEO hub and choose a practical topic to continue learning.",
+      };
+  const seoTopicBreadcrumb = seoTopicLinks[article.slug];
 
   const schema = {
     "@context": "https://schema.org",
@@ -89,8 +111,17 @@ export default async function GuideDetailPage({
     <>
       <JsonLd data={schema} />
       <Breadcrumbs items={[
-        { href: "/guides", label: "Guides" },
-        ...(article.category === "AI Search" ? [{ href: "/ai-search", label: "AI Search" }] : [{ href: "/seo", label: "SEO" }]),
+        ...(article.category === "AI Search"
+          ? [
+              { href: "/guides", label: "Guides" },
+              { href: "/ai-search", label: "AI Search" },
+            ]
+          : [
+              { href: "/seo/", label: "SEO" },
+              ...(seoTopicBreadcrumb
+                ? [{ href: seoTopicBreadcrumb.href, label: seoTopicBreadcrumb.label.replace("Explore ", "") }]
+                : []),
+            ]),
         { href: `/guides/${article.slug}`, label: article.title },
       ]} />
       <header className="mx-auto max-w-5xl px-4 pb-10 pt-8 sm:px-6 lg:px-8">

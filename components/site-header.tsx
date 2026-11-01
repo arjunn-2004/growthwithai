@@ -400,6 +400,7 @@ export function SiteHeader() {
             <details className="mobile-menu relative min-[1200px]:hidden">
               <summary className="cursor-pointer list-none rounded-full border border-white/10 px-3 py-2 text-xs text-zinc-300">Menu</summary>
               <nav aria-label="Mobile navigation" className="absolute right-0 top-full z-50 mt-3 grid min-w-52 gap-1 rounded-2xl border border-white/10 bg-[#0d0d0f] p-3 shadow-2xl">
+                <p className="px-2 pt-2 text-[10px] uppercase tracking-[0.18em] text-lime-300">Explore</p>
                 {exploreGroups.map((group) => (
                   <div key={group.title} className="px-2 py-2">
                     <p className="mb-1 text-[10px] uppercase tracking-[0.18em] text-lime-300">{group.title}</p>
@@ -426,7 +427,6 @@ export function SiteHeader() {
                 <button className="rounded-xl bg-[#007FFF] px-4 py-2 text-sm font-semibold text-[#06111F] transition hover:bg-[#168CFF]" type="submit">Search</button>
               </form>
             </details>
-            <Link href="/guides" className="button-secondary header-tools">Browse Guides <span aria-hidden="true">→</span></Link>
           </div>
         </div>
       </header>

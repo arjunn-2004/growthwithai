@@ -10,8 +10,6 @@ export const siteConfig = {
 
 export const navigation = [
   { href: "/guides", label: "Guides" },
-  { href: "/tools", label: "Tools (soon)" },
-  { href: "/labs", label: "Labs (soon)" },
   { href: "/resources", label: "Resources" },
   { href: "/about", label: "About" },
 ];
@@ -20,11 +18,12 @@ export const exploreGroups = [
   {
     title: "Search",
     links: [
-      { href: "/seo", label: "SEO" },
-      { href: "/seo#technical-seo", label: "Technical SEO" },
-      { href: "/guides/on-page-seo", label: "On-Page SEO" },
-      { href: "/seo#off-page-seo", label: "Off-Page SEO" },
-      { href: "/seo#local-seo", label: "Local SEO" },
+      { href: "/seo/", label: "SEO" },
+      { href: "/seo/technical-seo/", label: "Technical SEO" },
+      { href: "/seo/on-page-seo/", label: "On-Page SEO" },
+      { href: "/seo/off-page-seo/", label: "Off-Page SEO" },
+      { href: "/seo/local-seo/", label: "Local SEO" },
+      { href: "/seo/keyword-research/", label: "Keyword Research" },
     ],
   },
   {
@@ -36,11 +35,13 @@ export const exploreGroups = [
     ],
   },
   {
-    title: "SEO Foundations",
+    title: "More Topics",
     links: [
-      { href: "/guides/keyword-research", label: "Keyword Research" },
+      { href: "/aso", label: "ASO" },
       { href: "/content", label: "Content Optimization" },
       { href: "/performance", label: "Performance Optimization" },
+      { href: "/cro", label: "CRO" },
+      { href: "/ux", label: "UX" },
     ],
   },
 ];
@@ -50,9 +51,45 @@ export const optimizationCategories = [
   { title: "AEO", description: "Answer engine optimization", href: "/ai-search", detail: "Make useful, well-supported answers easier for answer engines to understand and surface." },
   { title: "GEO", description: "Generative engine optimization", href: "/ai-search", detail: "Improve how your expertise is understood and represented in generative search." },
   { title: "Content Optimization", description: "Helpful, search-ready content", href: "/content", detail: "Create clear, relevant content that meets search intent and answers real questions." },
-  { title: "Keyword Research", description: "Search terms and intent", href: "/guides/keyword-research", detail: "Discover the language people use and turn it into a focused content plan." },
+  { title: "Keyword Research", description: "Search terms and intent", href: "/seo/keyword-research", detail: "Discover the language people use and turn it into a focused content plan." },
   { title: "Performance Optimization", description: "Speed and Core Web Vitals", href: "/performance", detail: "Improve loading, responsiveness and visual stability as part of technical SEO." },
-  { title: "Technical SEO", description: "Crawlability and indexation", href: "/seo#technical-seo", detail: "Help search engines crawl, understand and index the important pages on your site." },
+  { title: "Technical SEO", description: "Crawlability and indexation", href: "/seo/technical-seo", detail: "Help search engines crawl, understand and index the important pages on your site." },
+];
+
+export const homepageTopicHubs = [
+  {
+    title: "SEO",
+    description: "Technical SEO, on-page optimization, keyword research and search intent.",
+    links: [{ href: "/seo", label: "Explore SEO" }],
+  },
+  {
+    title: "AI Search",
+    description: "AEO, GEO, LLM visibility and answer-focused content.",
+    links: [{ href: "/ai-search", label: "Explore AI Search" }],
+  },
+  {
+    title: "ASO",
+    description: "App discovery, store listings, keyword strategy and conversion.",
+    links: [{ href: "/aso", label: "Explore ASO" }],
+  },
+  {
+    title: "Content",
+    description: "Search intent, content optimization, topical structure and useful information.",
+    links: [{ href: "/content", label: "Explore Content" }],
+  },
+  {
+    title: "Performance",
+    description: "Core Web Vitals, speed, responsiveness and technical quality.",
+    links: [{ href: "/performance", label: "Explore Performance" }],
+  },
+  {
+    title: "CRO & UX",
+    description: "Conversion, usability, friction reduction and digital experience.",
+    links: [
+      { href: "/cro", label: "Explore CRO" },
+      { href: "/ux", label: "Explore UX" },
+    ],
+  },
 ];
 
 export const toolIdeas = [

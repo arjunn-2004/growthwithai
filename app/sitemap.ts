@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { exampleList, guideList } from "@/lib/site";
+import { seoTopicSlugs } from "@/lib/seo-topics";
 
 export const dynamic = "force-static";
 
@@ -27,6 +28,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: new Date("2026-10-24T00:00:00.000Z"),
   }));
 
+  const seoTopicPages = seoTopicSlugs.map((slug) => ({
+    url: `${baseUrl}/seo/${slug}/`,
+    lastModified: new Date("2026-10-24T00:00:00.000Z"),
+  }));
+
   const guidePages = guideList.map((guide) => ({
     url: `${baseUrl}/guides/${guide.slug}/`,
     lastModified: new Date("2026-10-24T00:00:00.000Z"),
@@ -39,6 +45,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     ...staticPages,
+    ...seoTopicPages,
     ...guidePages,
     ...examplePages,
   ];
