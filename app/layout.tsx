@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   description: siteConfig.description,
   
   verification: {
-  google: "R3JZiAQqQB2iBHS2rFfaxRYZ07KOsnmoRIhdrHOhsds",
+  google: "mtKCPy8QL8OAvtAhQFwtKVZfp04N5R9QqVybW5pf4dE",
   },
   
   alternates: {
