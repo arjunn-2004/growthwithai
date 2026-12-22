@@ -26,7 +26,7 @@
   const aeoReferences = [
     { label: "Google Search Central: Creating helpful, reliable, people-first content", href: "https://developers.google.com/search/docs/fundamentals/creating-helpful-content" },
     { label: "Google Search Central: Understand how structured data works", href: "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data" },
-    { label: "Google Search Central: Optimizing for generative AI features", href: "https://devizing s.google.com/search/docs/fundamentals/ai-optimization-guide" },
+    { label: "Google Search Central: Optimizing for generative AI features", href: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" },
   ];
 
   export const guideArticles: GuideArticle[] = [
