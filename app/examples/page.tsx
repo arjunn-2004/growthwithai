@@ -1,5 +1,6 @@
+import Link from "next/link";
 import { Breadcrumbs, PageHero, SectionIntro } from "@/components/site-shell";
-import { makeMetadata, optimizationExamples } from "@/lib/site";
+import { exampleList, makeMetadata, optimizationExamples } from "@/lib/site";
 
 export const metadata = makeMetadata(
   "Optimization in Practice: Educational Before-and-After Examples",
@@ -33,6 +34,26 @@ export default function ExamplesPage() {
               </div>
             </article>
           ))}
+        </div>
+        <div className="mt-12 border-t border-white/10 pt-12">
+          <SectionIntro
+            eyebrow="More to review"
+            title="Explore more examples"
+            description="See each pattern in a focused example page."
+          />
+          <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+            {exampleList.map((example) => (
+              <Link
+                key={example.slug}
+                href={`/examples/${example.slug}/`}
+                className="premium-card p-5"
+              >
+                <h2 className="text-lg font-semibold text-[#f4efe8]">{example.title}</h2>
+                <p className="mt-3 text-sm leading-6 text-zinc-400">{example.summary}</p>
+                <span className="card-link mt-4">Explore {example.title} <span aria-hidden="true">→</span></span>
+              </Link>
+            ))}
+          </div>
         </div>
         <p className="mt-7 rounded-2xl border border-white/10 bg-[#101012] p-5 text-sm leading-7 text-zinc-400">
           These examples are intentionally illustrative. No traffic, ranking, conversion, revenue or citation outcome has been measured or is implied.
