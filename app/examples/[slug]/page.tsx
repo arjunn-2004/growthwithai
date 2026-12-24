@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Breadcrumbs, JsonLd, PageHero } from "@/components/site-shell";
 import { exampleList, makeMetadata } from "@/lib/site";
+import SerpPreview from "@/components/SerpPreview";
 
 export function generateStaticParams() {
   return exampleList.map((example) => ({ slug: example.slug }));
