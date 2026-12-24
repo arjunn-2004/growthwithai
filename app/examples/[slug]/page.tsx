@@ -89,6 +89,7 @@ export default async function ExampleDetailPage({
       />
 
       <article className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
+        {slug === "serp-preview-pattern" && <SerpPreview />}
         <div className="rounded-[2rem] border border-white/10 bg-[#111214] p-6 sm:p-8">
           <ul className="space-y-4 text-[#d8d0c4]">
             {detail.details.map((item) => (
