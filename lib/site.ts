@@ -5,7 +5,7 @@ export const siteConfig = {
     "Practical guides for mastering SEO, AI Search, ASO, content, CRO, UX and web performance — built for better visibility and smarter digital growth.",
   url: "https://growthwithai.pages.dev",
   email: "hello@growthwithai.com",
-  defaultImage: "/og-image.svg",
+  defaultImage: "/og-image.png",
 };
 
 export const navigation = [
@@ -216,6 +216,14 @@ export function makeMetadata(title: string, description: string, path = "/") {
       siteName: siteConfig.name,
       locale: "en_US",
       type: "website" as const,
+      images: [
+        {
+          url: siteConfig.defaultImage,
+          width: 1200,
+          height: 630,
+          alt: "GrowthWithAI brand preview",
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image" as const,
