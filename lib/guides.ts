@@ -33,7 +33,7 @@
     {
       slug: "answer-engine-optimization",
       title: "Answer Engine Optimization (AEO): A Practical Beginner's Guide",
-      metaTitle:"Answer Engine Optimization (AEO): What It Is & How to Do It",
+      metaTitle: "What Is AEO? Answer Engine Optimization",
       description:"Learn what Answer Engine Optimization (AEO) is, how it differs from SEO, how answer engines work, and practical ways to improve content for AI-powered search.",
       category: "AI Search",
       publishedAt: "2026-10-07",
