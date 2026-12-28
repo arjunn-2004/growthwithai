@@ -70,7 +70,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     "@context": "https://schema.org",
     "@type": "Organization",
     name: siteConfig.name,
-    logo: `${siteConfig.url}/logo.png`,
+    logo: `${siteConfig.url}/growthwithai-logo.png`,
     url: siteConfig.url,
     email: siteConfig.email,
     description: siteConfig.description,
