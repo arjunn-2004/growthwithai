@@ -375,7 +375,7 @@ export function SiteHeader() {
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-5 px-4 py-3 sm:px-6 lg:px-8">
           <Link href="/" onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })} className="brand-wordmark" aria-label="GrowthWithAI home">
             <img
-              src="/logo.png"
+              src="/growthwithai-logo.png"
               alt="GrowthWithAI logo"
               width={36}
               height={36}
