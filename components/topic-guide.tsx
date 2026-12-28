@@ -57,14 +57,20 @@ export function TopicGuide({ topic }: { topic: TopicGuideKey }) {
       <div>
         <p className="eyebrow">Continue learning</p>
         <h2 className="mt-3 text-2xl font-semibold tracking-[-0.04em] text-white">Related articles and topics</h2>
-        <div className="mt-6 grid gap-4 md:grid-cols-3">
+        <div className="mt-6 flex flex-col items-start gap-4">
           {guide.reading.map((item) => (
-            <Link className="premium-card p-5 text-sm font-medium text-white transition hover:text-[#007FFF]" href={item.href} key={item.href}>
-              {item.title}
-              <span className="card-link mt-4">Read more <span aria-hidden="true">→</span></span>
-            </Link>
-          ))}
-        </div>
+      <Link
+        key={item.href}
+        href={item.href}
+        className="inline-flex items-center gap-2 py-1 text-base font-medium text-white hover:opacity-75 transition"
+        >
+          <span className="underline underline-offset-4">
+            {item.title}
+          </span>
+          <span aria-hidden="true">→</span>
+      </Link>
+        ))}
+      </div>
       </div>
     </section>
   );
