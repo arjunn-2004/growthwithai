@@ -141,6 +141,7 @@ export const topicGuides = {
       { title: "Conversion rate optimization", href: "/cro" },
       { title: "Content strategy", href: "/content" },
       { title: "Performance optimization", href: "/performance" },
+      { title: "Landing page UX audit", href: "/examples/landing-page-ux-audit/" },
     ],
   },
   cro: {
