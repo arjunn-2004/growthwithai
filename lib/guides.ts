@@ -206,7 +206,7 @@
     {
       slug: "aeo-vs-seo",
       title: "AEO vs SEO: What Is the Difference?",
-      metaTitle: "What Is AEO? Answer Engine Optimization",
+      metaTitle: "AEO vs SEO: Key Differences Explained",
       description: "Compare answer engine optimization with search engine optimization, where the approaches overlap, and how to plan for both.",
       category: "AI Search",
       publishedAt: "2026-10-07",
