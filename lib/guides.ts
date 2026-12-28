@@ -206,7 +206,7 @@
     {
       slug: "aeo-vs-seo",
       title: "AEO vs SEO: What Is the Difference?",
-      metaTitle: "AEO vs SEO: Differences, Overlap and Practical Priorities",
+      metaTitle: "What Is AEO? Answer Engine Optimization",
       description: "Compare answer engine optimization with search engine optimization, where the approaches overlap, and how to plan for both.",
       category: "AI Search",
       publishedAt: "2026-10-07",
@@ -258,7 +258,7 @@
     {
       slug: "how-to-do-answer-engine-optimization",
       title: "How to Do Answer Engine Optimization",
-      metaTitle: "How to Do Answer Engine Optimization: A Practical Workflow",
+      metaTitle: "How to Do AEO: A Step-by-Step Guide",
       description: "A practical workflow for finding real questions, improving answer clarity, building useful context and reviewing your work.",
       category: "AI Search",
       publishedAt: "2026-10-07",
@@ -312,7 +312,7 @@
     {
       slug: "answer-engine-optimization-examples",
       title: "Answer Engine Optimization Examples",
-      metaTitle: "Answer Engine Optimization Examples: Clear Page Patterns",
+      metaTitle: "Answer Engine Optimization Examples",
       description: "Educational examples of answer-first structure, helpful comparisons and transparent supporting evidence.",
       category: "AI Search",
       publishedAt: "2026-10-07",
