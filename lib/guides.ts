@@ -365,7 +365,7 @@
       slug: "keyword-research",
       title: "Keyword Research: A Practical Starting Point",
       metaTitle: "Keyword Research: A Practical, Intent-Led Guide",
-      description: "Turn audience questions and search language into a focused, intent-led content plan.",
+      description: "Learn how to find keyword ideas, group related queries by search intent and turn audience needs into a focused content plan for your website.",
       category: "SEO",
       publishedAt: "2026-10-07",
       updatedAt: "2026-10-07",
