@@ -15,7 +15,7 @@ export default function ContactPage() {
         eyebrow="Contact"
         title="Questions about a guide or tool?"
         subtitle="Get in touch with GrowthWithAI."
-        description="GrowthWithAI is an independent digital optimization publication. For questions about our published guides and topic explainers, send an email."
+        description="Have a question about a GrowthWithAI guide, SEO tool or digital optimization topic? Find our email contact details and get in touch with the publication."
       />
 
       <section className="mx-auto max-w-5xl px-4 py-12 sm:px-6 lg:px-8">
