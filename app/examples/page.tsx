@@ -3,7 +3,7 @@ import { Breadcrumbs, PageHero, SectionIntro } from "@/components/site-shell";
 import { exampleList, makeMetadata, optimizationExamples } from "@/lib/site";
 
 export const metadata = makeMetadata(
-  "Optimization in Practice: Educational Before-and-After Examples",
+  "SEO & UX Examples: Before and After",
   "Explore illustrative examples of clearer titles, descriptions, headings, links, image descriptions and calls to action.",
   "/examples",
 );
