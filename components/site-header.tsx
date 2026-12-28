@@ -374,7 +374,12 @@ export function SiteHeader() {
       <header className={`site-shell-header sticky top-0 z-50 border-b border-white/10 bg-[#080809]/85 backdrop-blur-xl${isScrolled ? " is-scrolled" : ""}`}>
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-5 px-4 py-3 sm:px-6 lg:px-8">
           <Link href="/" onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })} className="brand-wordmark" aria-label="GrowthWithAI home">
-            <span aria-hidden="true" className="brand-icon">G</span>
+            <img
+              src="/logo.png"
+              alt="GrowthWithAI logo"
+              width={36}
+              height={36}
+              />
             <span>GrowthWithAI</span>
           </Link>
 
