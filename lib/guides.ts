@@ -351,6 +351,10 @@
                 label: "Read the complete Answer Engine Optimization guide",
                 href: "/guides/answer-engine-optimization/",
               },
+              {
+                label: "Explore answer snippet structure examples",
+                href: "/examples/answer-snippet-structure/",
+              },
             ],
         },
       ],
