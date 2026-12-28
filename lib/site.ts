@@ -180,9 +180,9 @@ export const guideList: Guide[] = [
 ];
 
 export const exampleList = [
-  { slug: "serp-preview-pattern", title: "SERP Preview Pattern", summary: "A title and description rewrite that makes a page topic and purpose easier to understand." },
-  { slug: "answer-snippet-structure", title: "Answer Snippet Structure", summary: "A direct answer followed by context, steps and supporting detail." },
-  { slug: "landing-page-ux-audit", title: "Landing Page UX Audit", summary: "A practical review of page clarity, primary actions and common friction points." },
+  { slug: "serp-preview-pattern", title: "SERP Preview Pattern", summary: "Preview your page title, meta description and URL on desktop and mobile. Compare before-and-after drafts and learn how to write clearer search snippets." },
+  { slug: "answer-snippet-structure", title: "Answer Snippet Structure", summary: "Learn how to structure an answer with a direct response, helpful context and clear supporting details that make content easier to read and understand." },
+  { slug: "landing-page-ux-audit", title: "Landing Page UX Audit", summary: "Learn what to review in a landing page UX audit, including headline clarity, calls to action, trust signals, visual hierarchy and common friction points." },
 ];
 
 export const optimizationExamples = [
