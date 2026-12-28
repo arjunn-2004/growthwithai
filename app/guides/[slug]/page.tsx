@@ -31,6 +31,14 @@ export async function generateMetadata({
       type: "article",
       publishedTime: `${article.publishedAt}T00:00:00.000Z`,
       modifiedTime: `${article.updatedAt}T00:00:00.000Z`,
+      images: [
+        {
+          url: siteConfig.defaultImage,
+          width: 1200,
+          height: 630,
+          alt: "GrowthWithAI brand preview",
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",
