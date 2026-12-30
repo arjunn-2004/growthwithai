@@ -69,6 +69,8 @@ export default async function ExampleDetailPage({
     "@type": "Article",
     headline: detail.title,
     description: detail.summary,
+    datePublished: "2026-10-18",
+    dateModified: slug === "serp-preview-pattern" ? "2026-12-24" : undefined,
     author: { "@type": "Organization", name: "GrowthWithAI" },
     publisher: { "@type": "Organization", name: "GrowthWithAI" },
     mainEntityOfPage: `https://growthwithai.pages.dev/examples/${example.slug}`,
