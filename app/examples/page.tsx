@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { Breadcrumbs, PageHero, SectionIntro } from "@/components/site-shell";
-import { exampleList, makeMetadata, optimizationExamples } from "@/lib/site";
+import { Breadcrumbs, PageHero, SectionIntro, JsonLd } from "@/components/site-shell";
+import { exampleList, makeMetadata, optimizationExamples, siteConfig } from "@/lib/site";
 
 export const metadata = makeMetadata(
   "SEO & UX Examples: Before and After",
@@ -12,6 +12,23 @@ export default function ExamplesPage() {
   return (
     <>
       <Breadcrumbs items={[{ href: "/examples", label: "Examples" }]} />
+     
+      <JsonLd data={{
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      name: "SEO & UX Examples: Before and After",
+      url: `${siteConfig.url}/examples/`,
+      mainEntity: {
+      "@type": "ItemList",
+        itemListElement: exampleList.map((example, index) => ({
+          "@type": "ListItem",
+          position: index + 1,
+          name: example.title,
+          url: `${siteConfig.url}/examples/${example.slug}/`,
+        })),
+      },
+    }} />
+      
       <PageHero
         eyebrow="Optimization in practice"
         title="Small edits can make a page clearer."
